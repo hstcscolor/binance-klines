@@ -1,0 +1,7 @@
+{
+  "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT"],
+  "database_path": "klines.db",
+  "update_interval": 15,
+  "spot": true,
+  "futures": true
+}
